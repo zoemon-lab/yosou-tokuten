@@ -1,0 +1,27 @@
+{
+  "name": "ヨソウトクテン｜予想点と実際の点のずれ",
+  "short_name": "ヨソウトクテン",
+  "description": "テストごとに、生徒の予想点（生徒用リンク／QRで生徒が入力→返信コード、または先生が貼りつけ）と実際の点を入れます。予想と実際の散布図（ななめの線より上＝予想より高かった、下＝予想より低かった）、ずれの大きい生徒（自分を高く見すぎ・低く見す",
+  "id": "/yosou-tokuten/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4f46e5",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
